@@ -1,0 +1,22 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+.venv/
+backend/.venv/
+
+# Databases and generated artifacts
+backend/app.db
+backend/artifacts/
+backend/data/luna16-7/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor
+.idea/
+.vscode/
